@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,700&display=swap');
+
+/* coloress
+
+azul   #040082
+marroncito #827C00 
+violet #590082
+amarillo #FFF533.       
+
+*/
+
+header {
+    background-color: #590082;
+    font-family: "Google Sans Flex", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 1rem;        
+}
+a {
+    color: #FFF533;
+    text-decoration: none;
+}
+
+h1 , h2 {
+    font-family: "Google Sans Flex", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 3rem;
+}
+body{
+    background-color: #827C00;
+}
+
+.texto {
+    font-family: "Google Sans Flex", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+}
+
+footer{
+     background-color: #590082;
+     font-family: "Google Sans Flex", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
